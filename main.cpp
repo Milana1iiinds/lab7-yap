@@ -36,6 +36,7 @@ int main() {
     cout << "Ханойские башни (3 диска):" << endl;
     int moves = 0;
     hanoi(3, 'A', 'C', 'B', moves);
+    cout << "Всего ходов: " << moves << endl;
 
     cout << endl;
     cout << "Подмножества множества {1, 2, 3}:" << endl;
@@ -43,5 +44,6 @@ int main() {
     vector<int> current;
     int count = 0;
     subsets(numbers, 0, current, count);
+    cout << "Всего подмножеств: " << count << endl;
     return 0;
 }
